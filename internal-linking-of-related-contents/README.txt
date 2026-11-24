@@ -6,7 +6,7 @@ Tags: related posts, inline related posts, similar posts, contextual posts, inte
 Requires at least: 3.5.0
 Tested up to: 7.1
 Requires PHP: 5.6
-Stable tag: 1.2.8
+Stable tag: 1.2.9
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -164,8 +164,15 @@ Install Internal Linking of Related Contents will add a new admin page, where yo
 
 == Changelog ==
 
+= 1.2.9 =
+Release date - November, 23 - 2026
+
+* Fixed : Template preview issue in the options panel.
+* Fixed : Unexpected background color on the admin panel navigation tabs.
+* Edit : Code optimized
+
 = 1.2.8 =
-Release date – October, 06 - 2026
+Release date - October, 06 - 2026
 
 * Added: Option to hide the upsell notice in the plugin settings
 * Improved : Code optimization

@@ -149,6 +149,8 @@ input[type=file]:focus {
 #ilrc_panel_tabs li {
 	float:left;
 	margin:0;
+	background:none;
+	border:none
 }
 
 #ilrc_panel_tabs .select2 li {
@@ -414,6 +416,7 @@ div#Slideshow .ilrc_panel_container .ilrc_panel_box .button.upload_button {
 .ilrc_panel_container .ilrc_panel_box input[type="color"],
 .ilrc_panel_container .ilrc_panel_box select{
 	width:98%;
+	max-width:98%;
 	height:35px;
 	font-size:12px;
 	padding:0 1%;
@@ -534,7 +537,7 @@ div#Slideshow .ilrc_panel_container .ilrc_panel_box .button.upload_button {
 
 .ilrc_panel_container .ilrc_template_preview {
     position: relative;
-	display: inline-block;
+	display: block;
 	margin-top:20px;
 	margin-bottom:10px;
 }
