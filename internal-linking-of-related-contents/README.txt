@@ -4,9 +4,9 @@ Contributors: alexvtn
 Donate link: https://www.themeinprogress.com
 Tags: related posts, inline related posts, similar posts, contextual posts, internal linking
 Requires at least: 3.5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 5.6
-Stable tag: 1.2.9
+Stable tag: 1.2.9.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -163,6 +163,12 @@ Install Internal Linking of Related Contents will add a new admin page, where yo
 19. Template 19 (Premium)
 
 == Changelog ==
+
+= 1.2.9.1 =
+Release date - December, 08 - 2026
+
+* Tested with WordPress 7.2
+* Edit : Code optimized
 
 = 1.2.9 =
 Release date - November, 23 - 2026

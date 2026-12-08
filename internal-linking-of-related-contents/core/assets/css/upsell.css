@@ -2,7 +2,8 @@
    NOTICE SECTION
    =============================================== */
    
-.ilrc-upsell {
+.ilrc-upsell,
+.notice.ilrc-upsell {
 	width:calc(100% - 5px);
 	display:block;
     background-color: #F1F8E9;
